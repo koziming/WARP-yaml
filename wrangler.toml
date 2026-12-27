@@ -5,7 +5,7 @@ workers_dev = true
 keep_vars = true
 
 [vars]
-ADMIN_RAW_BASE = "https://raw.githubusercontent.com/CMToolbox/WARP.yaml/main"
+ADMIN_RAW_BASE = "https://raw.githubusercontent.com/CMToolbox/WARP.yaml/main/admin"
 
 [[kv_namespaces]]
 binding = "KV"
